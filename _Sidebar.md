@@ -1,5 +1,6 @@
-Defining fake news  
+## Defining fake news  
 * [[Definition of fake news]]  
 * [[Types of fake news]]  
-Contributing  
+
+## Contributing  
 * [[Blocklist syntax]]  
