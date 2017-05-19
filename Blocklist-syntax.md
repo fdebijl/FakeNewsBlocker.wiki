@@ -23,3 +23,6 @@ Additional notes about the website. Will be shown in the pop-up when the Fake Ne
 fakenewswebsite.com,https://wikipedia.org/List_of_fake_news_websites,1,Published fake news pertaining to Angela Merkel
 
 Note that simple lists are hard to maintain and may become unreadable for humans as size of the list grows. Consider using an advanced list when you want to specify more parameters than just URL and type.
+
+# Advanced (JSON) 
+Advanced lists allow key-value pairs and arbitrary omission of arguments. Recommended for larger or more comprehensive lists. Check the repository for an example blocklist file.
