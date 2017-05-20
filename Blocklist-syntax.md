@@ -1,7 +1,7 @@
 Fake News Blocker can interpret two types of blocklists: simple and advanced.
  
 # Simple  
-Simple lists are a set of URL's delimited by a line break. Two additional parameters may be present for each URL, delimited by a comma (`,`), but are not required for the plugin to function. When making a simple blocklist it is advised to save it as A txt file, but any file that presents plain text can technically be imported into the master blocklist by the plugin. Support for file types other than txt is however not guaranteed.
+Simple lists are a set of URL's delimited by a line break. Two additional parameters may be present for each URL, delimited by a comma (`,`), but are not required for the plugin to function. When making a simple blocklist it is advised to save it as A txt file, but any file that presents plain text can technically be imported into the master blocklist by the plugin. Support for file types other than txt is however not guaranteed. Because every optional argument may obviously be omitted the simple list can be a rudimentary list of just URL's.
  
 ### Syntax:  
 `domain, type, proof, notes`  
